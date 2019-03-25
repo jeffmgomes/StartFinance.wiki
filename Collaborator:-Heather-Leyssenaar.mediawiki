@@ -1,0 +1,7 @@
+= Heather Leyssenaar =
+*Collaborator for StartFinance Project
+*Responsible for: 
+**ShoppingListPage.xaml
+**ShoppingList.cs
+**ShoppingListPage.xaml.cs
+*Based at Elizabeth TAFESA
